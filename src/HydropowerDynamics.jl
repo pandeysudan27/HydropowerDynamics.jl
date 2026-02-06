@@ -1,5 +1,5 @@
 module HydropowerDynamics
 
-greet() = print("Hello World!")
+greet() = print("Hello Hydropower!")
 
 end # module HydropowerDynamics
